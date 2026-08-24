@@ -1,1 +1,4 @@
-*.dart linguist-detectable=true
+* linguist-language=Dart
+android/** linguist-vendored
+ios/** linguist-vendored
+web/** linguist-vendored
